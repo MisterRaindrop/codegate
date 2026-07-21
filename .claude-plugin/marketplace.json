@@ -1,0 +1,14 @@
+{
+  "name": "codegate-marketplace",
+  "owner": {
+    "name": "MisterRaindrop"
+  },
+  "description": "CodeGate plugins for evidence-based, adversarial code review before delivery.",
+  "plugins": [
+    {
+      "name": "codegate",
+      "source": "./plugins/codegate",
+      "description": "A read-only delivery gate for Claude Code with one independent Codex review."
+    }
+  ]
+}

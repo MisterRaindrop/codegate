@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "codegate",
+  "displayName": "CodeGate",
+  "description": "A read-only delivery gate for Claude Code that combines evidence-based review with one independent Codex adversarial review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "MisterRaindrop"
+  },
+  "homepage": "https://github.com/MisterRaindrop/codegate",
+  "repository": "https://github.com/MisterRaindrop/codegate",
+  "keywords": ["code-review", "codex", "quality", "refactoring", "testing"]
+}
